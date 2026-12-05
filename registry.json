@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "last_updated": "2026-10-20",
+  "last_updated": "2026-12-06",
   "sites": [
     {
       "name": "au-fuel-prices",
@@ -1370,6 +1370,22 @@
       "status": "deployed",
       "url": "https://huttese.benrichardson.dev",
       "repo_url": "https://github.com/ben-gy/huttese",
+      "note": "Hand-built outside the factory routine; added to the index by request."
+    },
+    {
+      "name": "live-pitch",
+      "repo": "ben-gy/live-pitch",
+      "date": "2026-12-06",
+      "description": "Watch any Premier League game this season, live or replayed, as a Football Manager style 2D match. The ball and the player on it follow ESPN's event data for every pass, touch and shot.",
+      "category": "sport",
+      "stack": "vanilla-js",
+      "data_strategy": "client-live + daily archive",
+      "data_sources": [
+        "ESPN public soccer feeds (site.api.espn.com, sports.core.api.espn.com), carrying Opta event data"
+      ],
+      "status": "deployed",
+      "url": "https://live-pitch.benrichardson.dev",
+      "repo_url": "https://github.com/ben-gy/live-pitch",
       "note": "Hand-built outside the factory routine; added to the index by request."
     }
   ]

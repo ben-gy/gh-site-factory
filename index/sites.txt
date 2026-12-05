@@ -1,7 +1,11 @@
 gh-site-factory — Project Index
-Last updated: 2026-10-20
+Last updated: 2026-12-06
 
 === Web Sites ===
+
+Live Pitch
+  https://live-pitch.benrichardson.dev
+  Every Premier League game, live or replayed, as a Football Manager style 2D match.
 
 Huttese
   https://huttese.benrichardson.dev

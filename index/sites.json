@@ -1,6 +1,24 @@
 {
-  "last_updated": "2026-10-20",
+  "last_updated": "2026-12-06",
   "sites": [
+    {
+      "name": "Live Pitch",
+      "slug": "live-pitch",
+      "icon": "trophy",
+      "category": "live-dashboards",
+      "description": "Watch any Premier League game this season, live or replayed, as a Football Manager style 2D match. The ball and the player on it follow ESPN's event data for every pass, touch and shot.",
+      "url": "https://live-pitch.benrichardson.dev",
+      "repo": "https://github.com/ben-gy/live-pitch",
+      "tags": [
+        "football",
+        "premier-league",
+        "live",
+        "match-replay",
+        "data-visualisation"
+      ],
+      "type": "web",
+      "date": "2026-12-06"
+    },
     {
       "name": "Huttese",
       "slug": "huttese",
